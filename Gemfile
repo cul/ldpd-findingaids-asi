@@ -21,7 +21,7 @@ gem 'mysql2'
 gem 'terser'
 
 # Use Puma as the app server
-gem 'puma', '~> 7.2.1'
+gem 'puma', '~> 7.2.3'
 
 # Use JavaScript with Vite [https://github.com/sergii/vite_rails]
 gem 'vite_rails'
